@@ -1,0 +1,48 @@
+{
+  "expo": {
+    "name": "FamilyGuard",
+    "slug": "familyguard",
+    "version": "1.0.0",
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTabletMode": true,
+      "bundleIdentifier": "com.familyguard.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./public/icon-192.png",
+        "backgroundColor": "#1e293b"
+      },
+      "package": "com.familyguard.app",
+      "versionCode": 1,
+      "permissions": [
+        "INTERNET",
+        "ACCESS_NETWORK_STATE",
+        "ACCESS_FINE_LOCATION",
+        "CAMERA",
+        "READ_CONTACTS"
+      ]
+    },
+    "web": {
+      "favicon": "./public/favicon.svg",
+      "bundle": true
+    },
+    "plugins": [
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "minSdkVersion": 21,
+            "targetSdkVersion": 34,
+            "compileSdkVersion": 34
+          }
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "familyguard-app"
+      }
+    }
+  }
+}
